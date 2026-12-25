@@ -1,0 +1,78 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-color-900: hsl(243, 96%, 9%);
+  --units-color-800: hsl(243, 27%, 20%);
+  --search-color-600: hsl(243, 23%, 30%);
+  --blue500: hsl(233, 67%, 56%);
+  --fw300: 300;
+  --fw500: 500;
+  --fw600: 600;
+  --fw600i: 600;
+  --fw700: 700;
+  --ff-primary: "DM Sans", sans-serif;
+  --ff-heading: "Bricolage Grotesque", sans-serif;
+}
+
+body {
+  font-size: 18px;
+  background-color: var(--bg-color-900);
+  color: white;
+  font-family: var(--ff-primary);
+  padding: 16px;
+}
+
+header > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.units {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px;
+  background-color: var(--units-color-800);
+  border-radius: 8px;
+  gap: 6px;
+}
+
+.units:hover {
+  cursor: pointer;
+}
+
+h1 {
+  font-family: var(--ff-heading);
+  font-weight: 700;
+  text-align: center;
+  padding: 12px 56px;
+  letter-spacing: 2px;
+}
+.top div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.top div > input {
+  padding: 20px;
+  border-radius: 16px;
+  color: white;
+  font-weight: 700;
+  background-color: var(--search-color-600);
+  border: 0 solid transparent;
+}
+
+.top div button {
+  padding: 20px;
+  border-radius: 16px;
+  color: white;
+  background-color: var(--blue500);
+  border: 0 solid transparent;
+}
